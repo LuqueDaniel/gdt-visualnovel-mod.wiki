@@ -1,0 +1,1 @@
+Welcome to the gdt-visualnovel-mod wiki!

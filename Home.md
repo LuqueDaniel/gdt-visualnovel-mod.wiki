@@ -5,4 +5,4 @@ This **Game Dev Tycoon mod** adds support for topics and researches related to v
 Features
 --------------------------------------------------------------------------------------------------------------
 * **[Topics list](https://github.com/LuqueDaniel/gdt-visualnovel-mod/wiki/Topics-list)**
-* **[Researchs list]()**
+* **[Researchs list](https://github.com/LuqueDaniel/gdt-visualnovel-mod/wiki/Researchs-list)**

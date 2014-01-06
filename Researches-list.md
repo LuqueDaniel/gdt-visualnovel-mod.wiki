@@ -1,4 +1,4 @@
-Visual Nvoel mod adds de following researchs.
+Visual Nvoel mod adds de following researches.
 
 * Auto Advance
 * Auto Saving

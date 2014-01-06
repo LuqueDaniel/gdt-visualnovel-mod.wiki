@@ -7,7 +7,7 @@ Features
 * **[Topics list](https://github.com/LuqueDaniel/gdt-visualnovel-mod/wiki/Topics-list)**
 * **[Researchs list](https://github.com/LuqueDaniel/gdt-visualnovel-mod/wiki/Researchs-list)**
 
-How to install.
+How to install
 -------------------------------------------------------------------------------------------------------------
 * Go to your Game Dev Tycoon directory
     - On Steam. Go to your Steam folder and go into "steamapps/common/Game Dev Tycoon".

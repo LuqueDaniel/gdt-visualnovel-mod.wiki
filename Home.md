@@ -8,10 +8,11 @@ Features
 * **[Researches list](https://github.com/LuqueDaniel/gdt-visualnovel-mod/wiki/Researches-list)**
 
 How to install
--------------------------------------------------------------------------------------------------------------
+--------------------------------------------------------------------------
 **Via Steam Workshop.**
 * **[Subscribe to Visual Novel Mod](http://steamcommunity.com/sharedfiles/filedetails/?id=299122114&searchtext=)**.
 
+**Manual install.**
 * Go to your Game Dev Tycoon directory
     - On Steam. Go to your Steam folder and go into "steamapps/common/Game Dev Tycoon".
 * Paste visualnovel-mod folder in mods directory.

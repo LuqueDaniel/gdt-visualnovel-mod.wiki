@@ -10,7 +10,7 @@ Features
 How to install
 --------------------------------------------------------------------------
 **Via Steam Workshop.**
-* **[Subscribe to Visual Novel Mod](http://steamcommunity.com/sharedfiles/filedetails/?id=299122114&searchtext=).**
+* **[Subscribe to Visual Novel Mod.](http://steamcommunity.com/sharedfiles/filedetails/?id=299122114&searchtext=)**
 
 **Manual install.**
 * Go to your Game Dev Tycoon directory

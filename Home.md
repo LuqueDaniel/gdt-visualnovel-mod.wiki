@@ -1,6 +1,6 @@
-This **Game Dev Tycoon mod** adds support for topics and researches related to visual novels.
+This **Game Dev Tycoon** mod adds some new topics and researches related to visual novels.
 
-**Last version:** 0.1
+**Last version:** 0.2
 
 Features
 -------------------------------------------------------------------------------------------------------------
@@ -9,6 +9,9 @@ Features
 
 How to install
 -------------------------------------------------------------------------------------------------------------
+**Via Steam Workshop.**
+* **[Subscribe to Visual Novel Mod](http://steamcommunity.com/sharedfiles/filedetails/?id=299122114&searchtext=)**.
+
 * Go to your Game Dev Tycoon directory
     - On Steam. Go to your Steam folder and go into "steamapps/common/Game Dev Tycoon".
 * Paste visualnovel-mod folder in mods directory.

@@ -15,3 +15,6 @@ Visual Nvoel mod adds de following researches.
 * Skip
 * Translations
 * Video Gallery
+* VR Theater
+* VR Interactive
+* Animation Scenes

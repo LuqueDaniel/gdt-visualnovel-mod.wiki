@@ -1,6 +1,6 @@
 This **Game Dev Tycoon** mod adds some new topics and researches related to visual novels.
 
-**Last version:** 0.2
+**Last version:** 0.3
 
 Features
 -------------------------------------------------------------------------------------------------------------
